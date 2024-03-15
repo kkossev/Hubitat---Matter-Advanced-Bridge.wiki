@@ -12,4 +12,4 @@
 
 -------------------
 
-([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge))
+([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge))
