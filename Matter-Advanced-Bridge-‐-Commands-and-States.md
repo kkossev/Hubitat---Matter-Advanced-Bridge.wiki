@@ -53,4 +53,4 @@ After discovering the bridged devices, the Advanced Matter Bridge device web pag
 
 [next page](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Preferences)
 
-Goto [Matter Advanced Bridge - main page](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge)
+Goto [Matter Advanced Bridge - main page](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Home)
