@@ -12,3 +12,4 @@ The package is available for installation via Hubtat Package Manager ([HPM](http
 
 Please follow the [instructions](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Home) on installing, configuring, and using the Matter Advanced Bridge published as GitHub Wiki pages.
 
+Many thanks to all who participated in the alpha-testing and helped with this project!
