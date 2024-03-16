@@ -1,5 +1,3 @@
-([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge))
-
 # Matter Advanced Bridge - Installation
 _(last updated 2024-03-16)_
 
@@ -11,7 +9,7 @@ The recommended installation method is via HPM - Browse by Tags 'Matter' or Sear
 
 
 **Please use HPM version 1.9.2 or newer!**
-
+The Bundle package is large and the installation on a C-7 hub may take up to 2 minutes, please be patient.
 
 The driver can also be installed manually from GitHub as a Bundle Zip-ed package : 
 
