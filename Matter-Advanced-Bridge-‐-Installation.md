@@ -1,12 +1,13 @@
 ([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge))
 
 # Matter Advanced Bridge - Installation
-_(last updated 2024-03-13)_
+_(last updated 2024-03-16)_
 
 The 'Matter Advanced Bridge' custom driver for Hubitat Elevation platform is now released.
 
-The recommended installation method is via HPM - search for 'Matter Advanced Bridge' : 
-![image](https://github.com/kkossev/Hubitat/assets/6189950/3e61c6c0-b844-4162-ab36-fb139e4447f7)
+The recommended installation method is via HPM - Browse by Tags 'Matter' or Search by Keywords 'Matter Advanced Bridge' : 
+![image](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/assets/6189950/9cbdfc02-a653-4cfa-b2bb-7486c4bf8dd3)
+
 
 
 **Please use HPM version 1.9.2 or newer!**
