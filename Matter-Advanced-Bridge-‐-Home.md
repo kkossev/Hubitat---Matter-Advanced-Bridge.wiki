@@ -6,6 +6,7 @@
 * ### [Preferences](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Preferences)
 
 * ### [Device Types supported](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Device-Types-support)
+  * #### [Door Locks (W.I.P)](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Door-Locks)
 
 * ### [Hubs and devices compatibility matrix](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-hubs-and-devices-compatibility-matrix)
   * ### [Tuya (Zemismart M1)](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Tuya-(Zemismart-M1))
