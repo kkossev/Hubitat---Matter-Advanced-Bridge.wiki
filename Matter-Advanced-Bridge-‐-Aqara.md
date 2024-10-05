@@ -16,25 +16,26 @@
 | Humidity Sensor           | working OK - tested          | Aqara Temperature and Humidity Sensor T1, Aqara TVOC sensor   |
 | Light Sensor T1           | working OK - tested          |Aqara Light Detection Sensor T1    |
 | Aqara Cube T1 Pro         | OK (exposed as 6 x OnOff)    | Aqara Cube T1 Pro                 |
-| Battery Level reporting   | working OK - tested          | as individual Battery device or part of an existing child device|
+| Battery Level reporting   | working OK - tested          | as individual Battery device or as part of an existing child device|
 | Aqara Curtain Motor       | working OK - tested          | Aqara Curtain Motor               |
+| Thermostats               | working OK - tested          |  Aqara thermostat E1 (TRV) -      |
+| Presence sensor FP1E      | working OK                   | Aqara FP1E (the new 2024 model)   |
 |:--------------------------|:----------------------------:|----------------------------------:|
-| Thermostats               | TODO (partially implemented) |  Aqara thermostat E1 (TRV) - TODO |
 | Aqara Door Lock           | partially working (status only) |  Aqara U100                    |
 | Smart Pet Feeder          | partially working (motion only) |  depends on lock and button implementations |
 | Door and Window Sensor    | TODO - check it!             |Aqara Door and Window Sensor, old and T1   |
 | Wireless Remote Switch    | TODO  (not implemented yet)  | Aqara Double Rocker H1 - CRASHES! |
 | Wireless button           | TODO  (not implemented yet)  | Xiaomi/Lumi            - CRASHES! |
-| Wired Remote Switch       | TODO  (not implemented yet)  | not imlemented                    |
+| Wired Remote Switch       | TODO  (not implemented yet)  | not implemented                   |
 |:--------------------------|:----------------------------:|-----------------------------------:|
 | Presence sensor FP1       | NOT working (not exposed via Matter)    | Aqara FP1              |
 | Presence sensor FP2       | NOT working (not exposed via Matter)    | Aqara FP2              |
 | PM 2.5                    | NOT working (not exposed via Matter)    | Aqara TVOC sensor      |
-| Atmosheric pressure       | NOT working (not exposed via Matter)    | Aqara TVOC sensor      |
+| Atmospheric pressure      | NOT working (not exposed via Matter)    | Aqara TVOC sensor      |
 | Light Detector T1         | NOT working (not exposed via Matter??)  | not tested             |
 | Xiaomi(Lumi) Light Sensor | NOT working (not exposed via Matter  )  | Xiaomi(Lumi) Light Sensor|
 | Smoke Detectors           | NOT working (not exposed via Matter).   | Aqara Smart Smoke Detector|
-| Wateer Leak Sensors       | NOT working (not exposed via Matter)    | Aqara Water Leak Sensor|
+| Wateer Leak Sensors       | NOT working (not exposed via Matter?)   | Aqara Water Leak Sensor|
 |:--------------------------|:---------------------------------------:|-----------------------:|
 | Aqara Dimmers             | Unknown                |   not tested / not implemented          |
 | Smart Natural Gas Detector| Unknown                |   not tested / not implemented          |
