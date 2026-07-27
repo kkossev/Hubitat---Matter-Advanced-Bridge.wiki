@@ -1,35 +1,24 @@
+# Matter Advanced Bridge
 
-* ### [Installation](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Installation)
+The documentation has moved out of this Wiki and into the repository.
 
-* ### [Commands and States](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Commands-and-States)
+### [Open the current documentation](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/blob/main/docs/user/index.md)
 
-* ### [Preferences](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Preferences)
+* [Installation](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/blob/main/docs/user/getting-started/installation.md)
+* [Using Matter devices](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/blob/main/docs/user/getting-started/use-with-matter-devices.md)
+* [Preferences](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/blob/main/docs/user/configuration/preferences.md)
+* [Commands and states](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/blob/main/docs/user/configuration/commands-and-states.md)
+* [Which driver do I get?](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/blob/main/docs/user/drivers/index.md)
+* [Compatibility overview](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/blob/main/docs/user/compatibility/overview.md)
+* [Compatibility matrix](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/blob/main/docs/user/compatibility/matrix.md)
+* [Troubleshooting](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/blob/main/docs/user/help/troubleshooting.md)
+* [Known issues](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/blob/main/docs/user/help/known-issues.md)
+* [Support and links](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/blob/main/docs/user/help/support-and-links.md)
+* [Revision history](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/blob/main/docs/user/project/revisions-history.md)
+* [Matter bridges](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/tree/main/docs/user/bridges) — Aqara, Philips Hue, SwitchBot, Tuya / Zemismart, others
 
-* ### [Device Types supported](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Device-Types-support)
-  * #### [Door Locks (W.I.P)](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Door-Locks)
+---
 
-* ### [Hubs and devices compatibility matrix](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-hubs-and-devices-compatibility-matrix)
-  * ### [Tuya (Zemismart M1)](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Tuya-(Zemismart-M1))
-  * ### [Aqara](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Aqara)
-  * ### [Philips Hue](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Philips-Hue)
-  * ### [Switchbot Hub2](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Switchbot-Hub2)
-  * ### [Other Matter Bridges](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-other-Matter-Bridges)
-  * ### [use with Matter devices](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-use-with-Matter-devices)
+These Wiki pages are kept so that older forum links and bookmarks keep working. They are no longer maintained; their content dated from 2024.
 
-* ### [Troubleshooting](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Troubleshooting)
-
-* ### [Known issues](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-known-issues)
-
-* ### [Links](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-links)
-
-
---------
-
-#### [Revisions history](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-revisions-history)
-#### [TODO list](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-TODO-list)
---------
-
-[next page](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Commands-and-States) 
-
-[back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge)
-
+[All documentation](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/tree/main/docs/user)

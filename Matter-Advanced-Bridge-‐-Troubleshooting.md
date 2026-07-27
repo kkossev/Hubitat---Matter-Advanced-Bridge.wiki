@@ -1,7 +1,11 @@
-(last edited 2024-03-03)
+# Documentation moved
 
-TODO
+The current Matter Advanced Bridge documentation is maintained in the repository, not in this Wiki:
 
------------------------
+### [Open the current documentation](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/blob/main/docs/user/help/troubleshooting.md)
 
-([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Home))
+---
+
+This Wiki page is kept so that older forum links and bookmarks keep working. Its previous content dated from 2024 and is no longer maintained — some of it described limitations that no longer exist. The full history remains in this page’s revision history.
+
+[All documentation](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/tree/main/docs/user)

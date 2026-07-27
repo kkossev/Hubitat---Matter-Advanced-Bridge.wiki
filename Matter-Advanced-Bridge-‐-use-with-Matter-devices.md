@@ -1,15 +1,11 @@
-As a 'side effect', the Matter Advanced Bridge package can be used not only with Matter Bridges, but also with Matter enabled devices which are paired directly to HE hubs.
+# Documentation moved
 
-This is possible because of the very similar way that a bridged Zigbee device is presented from the Matter Bridge if compared to a 'native' Matter device paired directly.  As an example, the following Matter devices were tested to also work with the Matter Bridge package : 
-* Aqara Matter Contact Sensor P2
-* Eve Energy Europe
-* Nanoleaf A19 Matter
-* Zemismart Matter Bulb
+The current Matter Advanced Bridge documentation is maintained in the repository, not in this Wiki:
 
-![image](https://github.com/kkossev/Hubitat/assets/6189950/4288defc-1e4d-46d6-bf0c-dde3a159eec8)
+### [Open the current documentation](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/blob/main/docs/user/getting-started/use-with-matter-devices.md)
 
---------------
+---
 
-[next page](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Troubleshooting)
+This Wiki page is kept so that older forum links and bookmarks keep working. Its previous content dated from 2024 and is no longer maintained — some of it described limitations that no longer exist. The full history remains in this page’s revision history.
 
-([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Home))
+[All documentation](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/tree/main/docs/user)

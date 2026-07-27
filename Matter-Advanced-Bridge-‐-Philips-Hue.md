@@ -1,26 +1,11 @@
-### <b>Philips Hue Hub as Matter Bridge</b>
-*last updated 2024/02/14*
+# Documentation moved
 
-|Device Type                | Status                    |          Remarks                      |
-|:--------------------------|:-------------------------:|--------------------------------------:|
-| Bulbs - On/Off            | working -   tested        |   All bulbs                           |
-| Bulbs - Level control     | working  -  tested        |   All bulbs                           |
-| Bulbs - CT control        | working  -  tested        |   All bulbs                           |
-| Bulbs - RGWB control      | working  -  tested        |   All bulbs                           |
-| Motion Sensor             | working  -  tested        |  Hue motion sensor                    |
-| Temperature Sensor        | working  -  tested        |  Hue motion sensor                    |
-| Plugs                     | working  -  tested        |                                       |
-|:--------------------------|:-------------------------:|--------------------------------------:|
-| Contact Sensors           | should be OK - NOT tested | not tested                            |
-|:--------------------------|:-------------------------:|--------------------------------------:|
-| Wireless button           | TODO  (not implemented yet)  | Xiaomi/Lumi            - CRASHES!  |
-| Wireless Dimmer           | TODO  (not implemented yet)  | Hue Dimmer v2     ?                |
-| Battery Level reporting   | TODO  (not implemented yet)  | Hue Dimmer v2     ?                |
-|:--------------------------|:-------------------------:|--------------------------------------:|
-| Hue Scenes                | NOT working (not exposed via Matter)    |                         |
-| Hue Groups                | NOT working (not exposed via Matter)    |                         |
-|:--------------------------|:-------------------------:|--------------------------------------:|
+The current Matter Advanced Bridge documentation is maintained in the repository, not in this Wiki:
 
+### [Open the current documentation](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/blob/main/docs/user/bridges/philips-hue.md)
 
----------------------
-([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Home))
+---
+
+This Wiki page is kept so that older forum links and bookmarks keep working. Its previous content dated from 2024 and is no longer maintained — some of it described limitations that no longer exist. The full history remains in this page’s revision history.
+
+[All documentation](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/tree/main/docs/user)
